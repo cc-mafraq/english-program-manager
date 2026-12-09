@@ -200,6 +200,7 @@ export enum DroppedOutReason {
   COVID = "COVID-19 Pandemic Related",
   FMEF = "Family Member or Employer Forbid Further Study",
   FTCLE = "Failed to Thrive in Classroom Environment",
+  FTOS = "Failed to Thrive in Online Study",
   GRAD = "Graduated from L5",
   IP = "Illness or Pregnancy",
   JOB = "Got a Job",
